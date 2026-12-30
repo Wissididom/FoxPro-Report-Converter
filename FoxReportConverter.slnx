@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FoxReportConverter.Cli/FoxReportConverter.Cli.csproj" />
+    <Project Path="src/FoxReportConverter/FoxReportConverter.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FoxReportConverter.Tests/FoxReportConverter.Tests.csproj" />
+  </Folder>
+</Solution>
