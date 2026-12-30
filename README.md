@@ -80,3 +80,5 @@ dotnet test
 
 `Input` reads both file forms into the model in `Model`; `Expressions` parses FoxPro expressions and translates them to C#;
 `Output` has one writer per format. The tests run converted reports in the FastReport Open Source engine and validate DOCX files against the Open XML schema.
+
+DOCX, ODT and OTT are written without a document library; [this evaluation of OfficeIMO](docs/officeimo-evaluation.md) explains why.
