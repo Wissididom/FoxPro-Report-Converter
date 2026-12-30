@@ -78,6 +78,8 @@ The converter prints a note for whatever it could not carry over in a report.
 dotnet test
 ```
 
+On Linux, the tests need `libgdiplus` for the FastReport engine. The converter itself does not.
+
 `Input` reads both file forms into the model in `Model`; `Expressions` parses FoxPro expressions and translates them to C#;
 `Output` has one writer per format. The tests run converted reports in the FastReport Open Source engine and validate DOCX files against the Open XML schema.
 
